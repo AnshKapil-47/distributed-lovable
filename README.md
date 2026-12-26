@@ -19,6 +19,12 @@ Describe an app in chat. An LLM writes a **React + Vite + Tailwind** project fil
 
 </div>
 
+### 🎬 See it working
+
+<a href="https://drive.google.com/file/d/1C5ynFX-fUDOVUohdWmp9pKL0x1H7b6wD/view?usp=sharing"><img src="https://img.shields.io/badge/Watch%20the%20demo%20video-Google%20Drive-4285F4?style=for-the-badge" alt="Watch the demo video on Google Drive"/></a>
+
+<a href="https://drive.google.com/file/d/1C5ynFX-fUDOVUohdWmp9pKL0x1H7b6wD/view?usp=sharing"><img src="Screenshots/ChatPage.png" alt="Distributed Lovable chat page. Click to watch the demo video" width="750"/></a>
+
 ---
 
 ## Table of Contents
